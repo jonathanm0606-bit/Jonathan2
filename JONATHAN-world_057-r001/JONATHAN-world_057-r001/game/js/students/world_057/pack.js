@@ -75,7 +75,7 @@ registerStudentPack({
     "mission": {
       "speaker": "Home Guide",
       "lines": [
-        "HELLO! welcome to Our Town. Meet with old man jen. Get the key, avoid the gaurds, and escape through the Door."
+        "HELLO! welcome to Our Town. Get the key, avoid the gaurds, and escape through the Door.",
         "Move with WASD/arrows. Tap J to strike where you face.",
         "Space jumps; it does not attack.",
         "A strike briefly interrupts a guard. Step back while your attack recharges.",
@@ -87,11 +87,11 @@ registerStudentPack({
   "level": {
     "id": "world_057_level",
     "mode": "platformer",
-    "name": "Castle Guard Run",
+    "name": "Pilot",
     "width": 960,
     "height": 640,
     "spawn": {
-      "x": 96,
+      "x": 100,
       "y": 532
     },
     "solids": [
@@ -170,7 +170,7 @@ registerStudentPack({
     // Optional shared melee module. Tap J to attack; Space still jumps in platformers.
     // Health/damage are whole numbers; cooldown/protection are seconds.
     "combat": {
-      "playerHealth": 5,
+      "playerHealth": 2,
       "attackDamage": 1,
       "attackReach": 64,
       "attackCooldown": 0.35,
@@ -189,7 +189,7 @@ registerStudentPack({
             "height": 28,
             "health": 2,
             "damage": 1,
-            "speed": 55
+            "speed": 50
           },
           {
             "id": "guard_two",
