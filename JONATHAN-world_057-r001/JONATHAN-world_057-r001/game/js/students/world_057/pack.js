@@ -34,7 +34,7 @@ registerStudentPack({
         "name": "Mechanic",
         "dialogueKey": "mission",
         "tileX": 5,
-        "tileY": 3
+        "tileY": 5
       },
       {
         "type": "portal",
