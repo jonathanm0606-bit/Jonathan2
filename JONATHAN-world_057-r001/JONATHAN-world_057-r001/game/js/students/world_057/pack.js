@@ -150,7 +150,7 @@ registerStudentPack({
         "x": 830,
         "y": 200,
         "width": 24,
-        "height": 80,
+        "height": 200,
         "requires": [
           "find_key"
         ]
