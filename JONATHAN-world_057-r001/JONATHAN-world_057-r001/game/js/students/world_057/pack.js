@@ -80,7 +80,7 @@ registerStudentPack({
         "Space jumps; it does not attack.",
         "A strike briefly interrupts a guard. Step back while your attack recharges.",
         "Walls and locked doors block attacks. White outline means temporary protection.",
-        "R resets health, enemies and collected items. Escape returns home."
+        "R Restarts the game, enemies and collected items. Escape returns home."
       ]
     }
   },
