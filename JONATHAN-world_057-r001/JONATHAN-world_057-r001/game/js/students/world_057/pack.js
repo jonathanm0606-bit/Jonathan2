@@ -148,7 +148,7 @@ registerStudentPack({
         "id": "gate",
         "label": "Gate",
         "x": 830,
-        "y": 500,
+        "y": 220,
         "width": 25,
         "height": 190,
         "requires": [
