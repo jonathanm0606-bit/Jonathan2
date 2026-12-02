@@ -174,7 +174,7 @@ registerStudentPack({
       "attackDamage": 1,
       "attackReach": 64,
       "attackCooldown": 0.35,
-      "invulnerabilitySeconds": 1
+      "invulnerabilitySeconds": 5
     },
     // One encounter first. Extra waves appear after the previous one is cleared.
     // Platformer guards must stand on solid ground; they cannot jump gaps or climb.
