@@ -148,8 +148,8 @@ registerStudentPack({
         "id": "gate",
         "label": "Gate",
         "x": 830,
-        "y": 530,
-        "width": 24,
+        "y": 500,
+        "width": 25,
         "height": 190,
         "requires": [
           "find_key"
