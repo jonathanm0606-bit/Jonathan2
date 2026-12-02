@@ -145,8 +145,8 @@ registerStudentPack({
     ],
     "doors": [
       {
-        "id": "gate",
-        "label": "Gate",
+        "id": "Portal",
+        "label": "Portal",
         "x": 830,
         "y": 470,
         "width": 24,
