@@ -82,6 +82,7 @@ registerStudentPack({
         "A strike briefly interrupts a guard. Step back while your attack recharges.",
         "Walls and locked doors block attacks. White outline means temporary protection.",
         "R Restarts the Level, enemies and collected items. Escape returns home."
+        "Please advice that the yellow square is to save game progress.",
       ]
     }
   },
@@ -154,6 +155,7 @@ registerStudentPack({
         "height": 330,
         "requires": [
           "find_key"
+          
         ]
       }
     ],
@@ -209,137 +211,3 @@ registerStudentPack({
     ]
   }
 });
-<!DOCTYPE html>
-<html>
-<head>
-<title>Epic Game Background</title>
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  overflow: hidden;
-  background: #050018;
-}
-
-.game {
-  width: 100vw;
-  height: 100vh;
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(
-    180deg,
-    #08001f,
-    #180044,
-    #41005c
-  );
-}
-
-/* Stars */
-.stars {
-  position: absolute;
-  inset: 0;
-  background-image:
-    radial-gradient(white 1px, transparent 2px),
-    radial-gradient(#a855f7 1px, transparent 2px);
-  background-size: 70px 70px, 110px 110px;
-  animation: moveStars 30s linear infinite;
-}
-
-@keyframes moveStars {
-  from { transform: translateY(0); }
-  to { transform: translateY(200px); }
-}
-
-/* Glowing moon */
-.moon {
-  position: absolute;
-  width: 130px;
-  height: 130px;
-  border-radius: 50%;
-  background: #e9d5ff;
-  box-shadow: 0 0 40px #c084fc,
-              0 0 100px #9333ea;
-  top: 15%;
-  right: 15%;
-}
-
-/* Mountains */
-.mountains {
-  position: absolute;
-  bottom: 100px;
-  width: 100%;
-  height: 300px;
-  background: #16002e;
-  clip-path: polygon(
-    0 100%, 15% 30%, 30% 80%,
-    50% 10%, 70% 75%, 85% 25%,
-    100% 80%, 100% 100%
-  );
-  filter: drop-shadow(0 0 15px #a855f7);
-}
-
-/* Ground */
-.ground {
-  position: absolute;
-  bottom: 0;
-  height: 110px;
-  width: 100%;
-  background: linear-gradient(
-    #6d28d9,
-    #16002e
-  );
-  border-top: 4px solid #d946ef;
-  box-shadow: 0 -10px 35px #c026d3;
-}
-
-/* Neon floor lines */
-.ground::before {
-  content: "";
-  position: absolute;
-  inset: 10px 0;
-  background: repeating-linear-gradient(
-    90deg,
-    transparent 0 45px,
-    #e879f9 46px 48px
-  );
-  opacity: 0.5;
-}
-
-/* Floating particles */
-.particle {
-  position: absolute;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #f0abfc;
-  box-shadow: 0 0 12px #e879f9;
-  animation: float 4s infinite ease-in-out;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-35px); }
-}
-
-</style>
-</head>
-
-<body>
-<div class="game">
-  <div class="stars"></div>
-  <div class="moon"></div>
-  <div class="mountains"></div>
-  <div class="ground"></div>
-
-  <div class="particle" style="left:15%;top:60%"></div>
-  <div class="particle" style="left:35%;top:45%"></div>
-  <div class="particle" style="left:65%;top:55%"></div>
-  <div class="particle" style="left:80%;top:70%"></div>
-  <div class="particle" style="left:50%;top:35%"></div>
-</div>
-</body>
-</html>
