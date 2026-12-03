@@ -189,7 +189,8 @@ registerStudentPack({
             "height": 28,
             "health": 2,
             "damage": 1,
-            "speed": 50
+            "speed": 50,
+            "Color": "Red"
           },
           {
             "id": "guard_two",
