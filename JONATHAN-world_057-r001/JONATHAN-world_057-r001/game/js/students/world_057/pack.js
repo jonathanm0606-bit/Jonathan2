@@ -76,13 +76,12 @@ registerStudentPack({
       "speaker": "Home Guide",
       "lines": [
         "HELLO! welcome to Our Town. Get the key, avoid the gaurds, and escape through the Gate.",
-        "The Purple square is a portal that leads to the level.",
+        "The Purple square is a portal that leads to the.",
         "Move with WASD/arrows. Tap J to strike where you face.",
         "Space jumps; it does not attack.",
         "A strike briefly interrupts a guard. Step back while your attack recharges.",
         "Walls and locked doors block attacks. White outline means temporary protection.",
         "R Restarts the Level, enemies and collected items. Escape returns home."
-        "Please advice that the yellow square is to save game progress.",
       ]
     }
   },
@@ -155,7 +154,6 @@ registerStudentPack({
         "height": 330,
         "requires": [
           "find_key"
-          
         ]
       }
     ],
