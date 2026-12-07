@@ -209,3 +209,12 @@ registerStudentPack({
     ]
   }
 });
+const GAME_ART = {
+  floor: "assets/floor-desert-sandstone.png",
+  wall: "assets/wall-wood-workshop-fortified.png",
+  npc: "assets/npc-explorer.png",
+  portal: "assets/portal-rune-arch.png",
+  exit: "assets/exit-temple-door.png",
+  savePoint: "assets/savepoint-healing-fountain.png",
+  submitPoint: "assets/submitpoint-notice-board.png"
+};
