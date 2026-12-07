@@ -31,7 +31,7 @@ registerStudentPack({
       {
         "type": "npc",
         "id": "coach",
-        "name": "Mechanic",
+        "name": "Guide",
         "dialogueKey": "mission",
         "tileX": 8,
         "tileY": 8
