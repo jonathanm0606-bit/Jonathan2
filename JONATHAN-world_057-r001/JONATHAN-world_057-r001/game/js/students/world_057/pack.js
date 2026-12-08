@@ -41,10 +41,10 @@ registerStudentPack({
         "id": "mission",
         "name": "Castle Guard Run",
         "levelId": "world_057_level",
-        "tileX": 8,
-        "tileY": 4,
-        "width": 48,
-        "height": 48
+        "tileX": 8.5,
+        "tileY": 1,
+        "width": 100,
+        "height": 100
       },
       {
         "type": "savePoint",
